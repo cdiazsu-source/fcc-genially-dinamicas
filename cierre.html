@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>FCC — Cierre del curso</title>
+<link rel="stylesheet" href="shared/engine.css"/>
+</head>
+<body class="embed">
+<div id="app" class="app">
+
+  <div class="hero">
+    <svg class="uifcito-svg" width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="32" cy="32" r="30" fill="var(--uifce-gold-400)"/>
+      <circle cx="32" cy="30" r="20" fill="#fff"/>
+      <circle cx="24" cy="28" r="3.4" fill="var(--uifce-blue-900)"/>
+      <circle cx="40" cy="28" r="3.4" fill="var(--uifce-blue-900)"/>
+      <path d="M22 36q10 10 20 0" stroke="var(--uifce-blue-900)" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M14 18q6-10 18-10M50 18q-6-10-18-10" stroke="var(--uifce-blue-700)" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M18 12l4-6 4 6-4 3z" fill="var(--uifce-blue-900)"/>
+    </svg>
+    <div>
+      <div class="kicker">Pestaña 10 — Cierre del curso</div>
+      <h1>¡Felicitaciones! Completaste los Fundamentos de Contabilidad de Costos y de Gestión</h1>
+      <p>Uifcito te acompañó en las 8 lecciones. Aquí tienes el resumen de tu recorrido.</p>
+    </div>
+  </div>
+
+  <section class="block">
+    <span class="tag">Resumen</span>
+    <h2>Lo que lograste</h2>
+    <p>Reconociste la contabilidad como sistema de información, comparaste la gestión convencional con la gestión estratégica de costos, analizaste la evolución de los sistemas de costos, distinguiste el costo del gasto, recorriste la historia de la contabilidad y de la contabilidad de costos, clasificaste los costos y sus elementos, calculaste el costo de producción y aplicaste la normativa contable en un ejercicio integrador.</p>
+  </section>
+
+  <section class="block">
+    <span class="tag">Mapa recorrido</span>
+    <h2>Checklist de las 8 lecciones</h2>
+    <div id="checklist"></div>
+  </section>
+
+  <section class="block">
+    <span class="tag">Siguiente paso</span>
+    <h2>Continúa en el curso presencial</h2>
+    <p>Estos fundamentos son la base con la que continuarás, en el curso presencial "Contabilidad de Gestión Avanzada", el estudio de las normas internacionales de contabilidad, los modelos de registro contable, los sistemas de acumulación de costos por órdenes y por procesos, los costos estándar, el costeo basado en actividades y las herramientas de análisis para la toma de decisiones.</p>
+  </section>
+
+  <footer class="course-footer">VA_FCC_FUN_FundamentosContabCostosGestion_2026-1 · UIFCE — Área de Virtualización Académica</footer>
+</div>
+
+<script src="shared/engine.js"></script>
+<script>
+  const titles = [
+    "La contabilidad como sistema de información: subsistemas y contabilidad directiva",
+    "Enfoques de gestión: de la contabilidad convencional a la gestión estratégica de costos",
+    "Sistemas de costos: evolución, funciones y objeto de costeo",
+    "Marco teórico de los costos: costo, gasto y clasificación de las empresas",
+    "Evolución histórica de la contabilidad y de la contabilidad de costos y de gestión",
+    "Clasificación de los costos y elementos del costo",
+    "Costo de producción: materiales, transformación y control",
+    "Normativa contable, inventarios y aplicación práctica",
+  ];
+  window.FCCEngine.buildObjectives(
+    document.getElementById("checklist"),
+    titles.map((t, i) => "Lección " + (i + 1) + " — " + t)
+  );
+</script>
+</body>
+</html>

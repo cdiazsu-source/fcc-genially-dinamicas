@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>FCC — Presentación general del curso</title>
+<link rel="stylesheet" href="shared/engine.css"/>
+<style>
+  .course-table{width:100%;border-collapse:collapse;font-size:.82rem;margin-top:8px}
+  .course-table th,.course-table td{border:1px solid #E3E9F0;padding:8px 10px;text-align:left;vertical-align:top}
+  .course-table th{background:var(--uifce-blue-100);color:var(--uifce-blue-900)}
+  .table-scroll{overflow-x:auto}
+  .lesson-links{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+  @media(max-width:700px){.lesson-links{grid-template-columns:repeat(2,1fr)}}
+  .lesson-links a{
+    display:block;text-decoration:none;background:#fff;border:1px solid var(--uifce-blue-500);color:var(--uifce-blue-700);
+    border-radius:10px;padding:9px 10px;font-size:.82rem;font-weight:700;text-align:center;
+  }
+  .lesson-links a:hover{background:var(--uifce-blue-100)}
+</style>
+</head>
+<body class="embed">
+<div id="app" class="app">
+
+  <div class="hero">
+    <svg class="uifcito-svg" width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="32" cy="32" r="30" fill="var(--uifce-gold-400)"/>
+      <circle cx="32" cy="30" r="20" fill="#fff"/>
+      <circle cx="24" cy="28" r="3.4" fill="var(--uifce-blue-900)"/>
+      <circle cx="40" cy="28" r="3.4" fill="var(--uifce-blue-900)"/>
+      <path d="M22 38q10 8 20 0" stroke="var(--uifce-blue-900)" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path d="M14 18q6-10 18-10M50 18q-6-10-18-10" stroke="var(--uifce-blue-700)" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <div class="kicker">Pestaña 1 — Presentación general del curso</div>
+      <h1>Fundamentos de Contabilidad de Costos y de Gestión</h1>
+      <p>Nivel FUN · Período 2026-1 · UIFCE — Área de Virtualización Académica</p>
+    </div>
+  </div>
+
+  <section class="block">
+    <span class="tag">Introducción general</span>
+    <h2>De qué trata este curso</h2>
+    <p>Este curso virtual busca que el estudiante reconozca los principios fundamentales de la contabilidad de gestión y su relación con la contabilidad financiera, y que identifique el proceso histórico de la contabilidad financiera y de gestión, como paso previo al estudio de los métodos de costeo, la normatividad internacional y las herramientas de toma de decisiones que se profundizan en la asignatura presencial "Contabilidad de Gestión Avanzada".</p>
+    <p>A lo largo de ocho lecciones recorrerás: la contabilidad como sistema de información y sus subsistemas; los enfoques de gestión de costos; la evolución y funciones de los sistemas de costos; la distinción entre costo y gasto; la evolución histórica de la contabilidad de costos; los criterios de clasificación de los costos; la composición del costo de producción; y la normativa contable de costos e inventarios, integrando todo en un ejercicio práctico de estado de resultados.</p>
+  </section>
+
+  <section class="block" id="mapa">
+    <span class="tag">Mapa del curso</span>
+    <h2>Las 8 lecciones</h2>
+    <p class="muted">Cada lección concentra su desarrollo en pocas pantallas de alta interactividad (capas base, de expansión y aplicada), en vez de una pantalla por idea.</p>
+    <div class="lesson-links" id="lesson-links"></div>
+  </section>
+
+  <section class="block">
+    <span class="tag">Por qué este orden</span>
+    <h2>Justificación de cada lección</h2>
+    <div id="justificacion"></div>
+  </section>
+
+  <section class="block">
+    <span class="tag">Detalle</span>
+    <h2>Objetivo, profundidad y actividad de cada lección</h2>
+    <div class="table-scroll">
+      <table class="course-table">
+        <thead><tr><th>N°</th><th>Nombre</th><th>Objetivo principal</th><th>Actividad / dinámica</th></tr></thead>
+        <tbody id="tabla-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer class="course-footer">VA_FCC_FUN_FundamentosContabCostosGestion_2026-1 · UIFCE — Área de Virtualización Académica</footer>
+</div>
+
+<script src="shared/engine.js"></script>
+<script>
+  const E = window.FCCEngine;
+
+  const lessons = [
+    { n: 1, title: "La contabilidad como sistema de información: subsistemas y contabilidad directiva",
+      just: "Punto de entrada del curso: qué es la contabilidad, cómo se organiza en subsistemas y dónde se ubica el profesional de costos en la organización.",
+      objetivo: "Reconocer la contabilidad como sistema de información y diferenciar sus subsistemas.",
+      actividad: "Emparejamiento de subsistemas + organigrama" },
+    { n: 2, title: "Enfoques de gestión: de la contabilidad convencional a la gestión estratégica de costos",
+      just: "Sitúa la contabilidad directiva dentro de la evolución de las escuelas de administración y la gestión estratégica de costos.",
+      objetivo: "Diferenciar la gestión convencional de la gestión estratégica de costos.",
+      actividad: "Clasificación convencional/estratégica + quiz de escuelas" },
+    { n: 3, title: "Sistemas de costos: evolución, funciones y objeto de costeo",
+      just: "Aplica los marcos teóricos previos al análisis de cómo evolucionan los sistemas de costos y qué es un objeto de costos.",
+      objetivo: "Analizar la evolución y funciones de los sistemas de costos y el objeto de costeo.",
+      actividad: "Clasificación por fases + directo/indirecto" },
+    { n: 4, title: "Marco teórico de los costos: costo, gasto y clasificación de las empresas",
+      just: "Distingue costo de gasto —pilar de toda la asignatura— y clasifica las empresas según su actividad.",
+      objetivo: "Distinguir costo y gasto y clasificar las empresas por su tipo de actividad.",
+      actividad: "Clasificación costo/gasto + quiz de empresas" },
+    { n: 5, title: "Evolución histórica de la contabilidad y de la contabilidad de costos y de gestión",
+      just: "Ofrece perspectiva histórica de cómo llegó a ser la contabilidad de costos y de gestión que se estudió antes.",
+      objetivo: "Reconocer la evolución histórica de la contabilidad y de la contabilidad de costos.",
+      actividad: "Línea de tiempo interactiva" },
+    { n: 6, title: "Clasificación de los costos y elementos del costo",
+      just: "Organiza los costos según distintos criterios y presenta sus elementos; puente directo al cálculo del costo de producción.",
+      objetivo: "Clasificar los costos según distintos criterios y organizar sus elementos.",
+      actividad: "Clasificación múltiple + emparejamiento" },
+    { n: 7, title: "Costo de producción: materiales, transformación y control",
+      just: "Profundiza en los materiales y cómo se integran para formar el costo de producción, con control interno.",
+      objetivo: "Determinar los componentes del costo de producción y aplicar el control de materiales.",
+      actividad: "Calculadora guiada de costo de producción" },
+    { n: 8, title: "Normativa contable, inventarios y aplicación práctica",
+      just: "Cierra el módulo con la normativa vigente, los inventarios y un ejercicio numérico integrador de estado de resultados.",
+      objetivo: "Relacionar la normativa contable con los inventarios y aplicar lo aprendido en un ejercicio.",
+      actividad: "Ejercicio numérico aplicado (estado de resultados)" },
+  ];
+
+  const linksHost = document.getElementById("lesson-links");
+  lessons.forEach((l) => {
+    const a = document.createElement("a");
+    a.href = "lesson" + l.n + ".html";
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.textContent = "Lección " + l.n;
+    linksHost.appendChild(a);
+  });
+
+  E.buildAccordion(
+    document.getElementById("justificacion"),
+    lessons.map((l) => ({ title: "Lección " + l.n + " — " + l.title, body: l.just }))
+  );
+
+  const tbody = document.getElementById("tabla-body");
+  lessons.forEach((l) => {
+    const tr = document.createElement("tr");
+    tr.innerHTML = `<td>${l.n}</td><td>${l.title}</td><td>${l.objetivo}</td><td>${l.actividad}</td>`;
+    tbody.appendChild(tr);
+  });
+</script>
+</body>
+</html>

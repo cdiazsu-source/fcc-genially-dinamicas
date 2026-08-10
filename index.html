@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>FCC — Dinámicas locales (previsualización)</title>
+<link rel="stylesheet" href="shared/engine.css"/>
+<style>
+  .list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+  .list li{background:#fff;border:1px solid #E3E9F0;border-radius:10px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .list a.open{text-decoration:none;background:var(--uifce-blue-700);color:#fff;padding:6px 14px;border-radius:8px;font-size:.82rem;font-weight:700}
+  .list code{font-size:.78rem;color:var(--uifce-muted)}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="hero">
+    <div>
+      <div class="kicker">Solo para desarrollo local</div>
+      <h1>Dinámicas FCC — Índice de previsualización</h1>
+      <p>Estas son las 10 URLs (una por pestaña de Genially) que debes revisar aquí antes de embeberlas como iframe. No es contenido para el estudiante.</p>
+    </div>
+  </div>
+  <section class="block">
+    <ul class="list" id="list"></ul>
+  </section>
+</div>
+<script>
+  const base = location.origin;
+  const pages = [
+    { label: "Pestaña 1 — Presentación general del curso", href: "intro.html" },
+    { label: "Pestaña 2 — Lección 1", href: "lesson1.html" },
+    { label: "Pestaña 3 — Lección 2", href: "lesson2.html" },
+    { label: "Pestaña 4 — Lección 3", href: "lesson3.html" },
+    { label: "Pestaña 5 — Lección 4", href: "lesson4.html" },
+    { label: "Pestaña 6 — Lección 5", href: "lesson5.html" },
+    { label: "Pestaña 7 — Lección 6", href: "lesson6.html" },
+    { label: "Pestaña 8 — Lección 7", href: "lesson7.html" },
+    { label: "Pestaña 9 — Lección 8", href: "lesson8.html" },
+    { label: "Pestaña 10 — Cierre del curso", href: "cierre.html" },
+  ];
+  const list = document.getElementById("list");
+  pages.forEach((p) => {
+    const li = document.createElement("li");
+    const url = base + "/" + p.href;
+    li.innerHTML = `<div><strong>${p.label}</strong><br/><code>${url}</code></div>`;
+    const a = document.createElement("a");
+    a.className = "open";
+    a.href = p.href;
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.textContent = "Abrir ↗";
+    li.appendChild(a);
+    list.appendChild(li);
+  });
+</script>
+</body>
+</html>
